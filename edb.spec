@@ -1,6 +1,6 @@
 %define	name	edb
 %define version 1.0.5.050
-%define release 6
+%define release 7
 
 %define major 1
 %define libname %mklibname %{name} %major
